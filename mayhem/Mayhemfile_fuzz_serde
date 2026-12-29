@@ -1,0 +1,6 @@
+project: savantenvs/concurrent-map
+target: fuzz_serde
+cmds:
+  - cmd: /mayhem/fuzz_serde
+    libfuzzer: true
+    timeout: 30
